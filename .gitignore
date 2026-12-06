@@ -4,3 +4,4 @@
 *.partial
 .tsv-sort-*/
 /sorted.smi
+.smi
